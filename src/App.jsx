@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion'
-import { Footer } from './components/Footer'
 import { Navbar } from './components/Navbar'
 import { Home } from './pages/Home'
 
@@ -15,7 +14,6 @@ function App() {
       <main>
         <Home />
       </main>
-      <Footer />
     </motion.div>
   )
 }

@@ -56,10 +56,18 @@ textarea {
 
 .grid-overlay {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   background-size: 48px 48px;
   mask-image: linear-gradient(to bottom, black, transparent 72%);
+}
+
+.hero-lighting {
+  background:
+    radial-gradient(circle at 50% 32%, rgba(255, 255, 255, 0.13), transparent 24rem),
+    radial-gradient(circle at 50% 8%, rgba(255, 255, 255, 0.06), transparent 34rem),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.045), transparent 58%);
+  mask-image: linear-gradient(to bottom, black 12%, transparent 88%);
 }
 
 .glass-panel {

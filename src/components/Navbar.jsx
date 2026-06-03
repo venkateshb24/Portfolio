@@ -38,7 +38,7 @@ export function Navbar() {
         </div>
 
         <div className="hidden items-center gap-2 md:flex">
-          <Button href={profile.resume} icon={Download} className="h-10 px-4">
+          <Button href={profile.resume} icon={Download} className="h-10 px-4" target="_blank" rel="noreferrer">
             Resume
           </Button>
         </div>
@@ -66,7 +66,7 @@ export function Navbar() {
             </a>
           ))}
           <div className="mt-2 flex gap-2">
-            <Button href={profile.resume} icon={Download} className="flex-1">
+            <Button href={profile.resume} icon={Download} className="flex-1" target="_blank" rel="noreferrer">
               Resume
             </Button>
           </div>

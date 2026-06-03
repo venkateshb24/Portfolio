@@ -1,36 +1,33 @@
 import {
   BarChart3,
   Braces,
-  Code2,
-  Database,
+  BriefcaseBusiness,
   GitBranch,
   Globe,
   Layers3,
   Mail,
   Network,
   Rocket,
-  Server,
   Sparkles,
-  Terminal,
   Workflow,
 } from 'lucide-react'
 
 export const profile = {
-  name: 'Venkatesh',
-  role: 'Full-stack Developer',
+  name: 'Venkatesh B',
+  role: 'Full Stack Developer crafting clean and modern web applications',
   location: 'India',
-  email: 'hello@example.com',
-  github: 'https://github.com/your-username',
-  linkedin: 'https://linkedin.com/in/your-profile',
+  phone: '+91 - 8667797045',
+  email: 'venkateshb0018@gmail.com',
+  github: 'https://github.com/venkateshb24',
+  linkedin: 'https://www.linkedin.com/in/venkatesh-b-945b91329/',
   resume: '/resume.pdf',
-  headline: 'Software developer focused on clean, reliable web applications.',
-  intro:
-    'I build practical React interfaces, backend systems, and product workflows that are simple to use and easy to maintain. I am looking for software development roles where I can contribute to real product work.',
+  headline: 'Crafting modern web applications with precision, performance, and clean user experiences.',
 }
 
 export const navItems = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -42,89 +39,101 @@ export const socials = [
 ]
 
 export const stats = [
-  { label: 'Core stack', value: 'React' },
-  { label: 'Focus', value: 'SaaS UI' },
-  { label: 'Status', value: 'Open' },
+  { label: 'Core stack', value: 'MERN' },
+  { label: 'Focus', value: 'SDE + DSA' },
+  { label: 'Status', value: 'Open to opportunities' },
 ]
 
 export const timeline = [
   {
     period: 'Now',
-    title: 'Building production-grade portfolio systems',
-    text: 'Focusing on polished frontends, clean component architecture, and thoughtful developer experience.',
+    title: 'Full-stack product building',
+    text: 'Designing and shipping web apps with React, Node, and thoughtful UI — from auth flows to dashboards.',
   },
   {
     period: 'Recently',
-    title: 'Explored dashboard and analytics products',
-    text: 'Designed interfaces that combine data clarity, responsive layouts, and smooth micro-interactions.',
+    title: 'Event management platform',
+    text: 'Built a MERN application with JWT auth, REST APIs, role-based access, and an admin dashboard.',
   },
   {
-    period: 'Foundation',
-    title: 'Full-stack engineering fundamentals',
-    text: 'Worked across React, APIs, databases, deployment workflows, and collaborative tooling.',
+    period: 'Earlier',
+    title: 'Learning by building',
+    text: 'Explored e-commerce UIs, real-time systems, and projects that blend frontend polish with solid backends.',
   },
 ]
 
 export const skillGroups = [
   {
-    title: 'Frontend',
-    icon: Code2,
-    items: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Responsive UI'],
+    title: 'Languages',
+    items: ['C', 'C++', 'Java'],
   },
   {
-    title: 'Backend',
-    icon: Server,
-    items: ['Node.js', 'Express', 'REST APIs', 'Auth', 'Service Design'],
+    title: 'Core concepts',
+    items: ['Data Structures', 'OOP', 'DBMS'],
+  },
+  {
+    title: 'Web',
+    items: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Node.js', 'Express.js'],
   },
   {
     title: 'Database',
-    icon: Database,
-    items: ['MongoDB', 'PostgreSQL', 'SQL', 'Data Modeling', 'Caching'],
+    items: ['MySQL', 'MongoDB'],
   },
   {
     title: 'Tools',
-    icon: Terminal,
-    items: ['Git', 'GitHub', 'Figma', 'Vercel', 'Postman'],
+    items: ['Git', 'GitHub', 'Postman', 'VS Code', 'Canva'],
   },
 ]
 
 export const projects = [
   {
-    title: 'PaceUp',
+    title: 'Student Productivity & DSA Consistency Tracker',
     description:
-      'A premium productivity and fitness progress platform with goal tracking, analytics, and personalized routines.',
-    stack: ['React', 'Node.js', 'MongoDB', 'Tailwind', 'Charts'],
-    github: 'https://github.com/your-username/paceup',
-    demo: 'https://paceup.example.com',
-    featured: true,
-    highlights: ['Habit velocity insights', 'Weekly performance snapshots', 'Goal cohorts and reminders'],
-    metrics: [
-      { label: 'Weekly consistency', value: '84%' },
-      { label: 'Active routines', value: '18' },
-      { label: 'Goal lift', value: '+32%' },
-    ],
+      'MERN app to track DSA practice, coding streaks, and academic goals with secure JWT authentication and dashboard-style insights.',
+    stack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'JWT', 'React Hooks'],
+    image: '/projects/dsa-tracker.png',
+    github: 'https://github.com/venkateshb24/STUDENT-PRODUCTIVITY-TRACKER.git',
+    demo: 'https://example.com',
   },
   {
-    title: 'Atlas CRM',
-    description: 'A compact sales workspace for managing accounts, tasks, and pipeline health.',
-    stack: ['React', 'Express', 'PostgreSQL'],
-    github: 'https://github.com/your-username/atlas-crm',
-    demo: 'https://atlas.example.com',
+    title: 'E-Commerce Web Application',
+    description:
+      'Responsive e-commerce UI with search/filtering, cart management, and localStorage-based authentication; built reusable UI components with Tailwind.',
+    stack: ['React', 'JavaScript', 'Context API', 'Tailwind CSS', 'LocalStorage'],
+    image: '/projects/ecommerce.png',
+    github: 'https://github.com/venkateshb24/FUTURE_FS_02_ECommerce.git',
+    demo: 'https://example.com',
   },
   {
-    title: 'Flowdesk',
-    description: 'A Notion-inspired planning dashboard with boards, timelines, and collaborative notes.',
-    stack: ['Vite', 'Tailwind', 'Firebase'],
-    github: 'https://github.com/your-username/flowdesk',
-    demo: 'https://flowdesk.example.com',
-  },
-  {
-    title: 'API Forge',
-    description: 'Developer tooling for testing endpoints, saving collections, and sharing API docs.',
-    stack: ['Node.js', 'React', 'JWT'],
-    github: 'https://github.com/your-username/api-forge',
-    demo: 'https://apiforge.example.com',
+    title: 'AI-Powered Accident Detection System',
+    description:
+      'Real-time accident detection using YOLO + OpenCV from live video feeds, with automated alerts using GPS + Twilio APIs.',
+    stack: ['Python', 'OpenCV', 'YOLO', 'Twilio', 'Google Maps API'],
+    image: '/projects/accident-detection.png',
+    github: 'https://github.com/venkateshb24/accident-detection-yolo',
+    demo: 'https://example.com',
   },
 ]
 
-export const featureIcons = [Rocket, Workflow, BarChart3, Braces, Layers3, Network, Globe, Sparkles]
+export const experiences = [
+  {
+    role: 'MERN Stack Intern',
+    company: 'Better Tomorrow',
+    duration: '2025',
+    description:
+      'Worked on full stack web applications using the MERN stack, focusing on backend APIs, authentication systems, and responsive frontend interfaces. Built a capstone project with secure JWT authentication and role-based functionality.',
+    skills: ['React', 'Node.js', 'Express.js', 'MongoDB', 'JWT'],
+    certificate: '/certificates/mern-intern.png',
+  },
+  {
+    role: 'Full Stack Web Development Intern',
+    company: 'Future Interns',
+    duration: '2025',
+    description:
+      'Completed a one-month internship focused on independent full stack development tasks and modern web application workflows. Strengthened frontend development, backend integration, and project structuring skills.',
+    skills: ['React.js', 'JavaScript', 'Tailwind CSS', 'Node.js'],
+    certificate: '/certificates/fullstack-intern.png',
+  },
+]
+
+export const featureIcons = [BriefcaseBusiness, Rocket, Workflow, BarChart3, Braces, Layers3, Network, Globe, Sparkles]
